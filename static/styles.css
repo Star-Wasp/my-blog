@@ -3,21 +3,29 @@ html {
     margin: 10px
     }
 
+body {
+    background-color: #faa7d0
+    }
+
 .title {
-    background-color: aquamarine;
+    background-color: #eb88ca;
     align: center;
-    padding: 5px;
-    border: 10px solid green
+    padding: 10px;
+    border: 10px solid #fc08ab;
+    margin:auto;
+    width: 600px
     }
 
 .post {
-    background: lightblue;
+    background: #c88df2;
     padding: 5px;
-    border: 10px solid blue;
-    margin: 10px;
+    border: 10px solid #900af0;
+    margin: auto;
+    width: 600px;
     }
 
-.post-link {
-    text-color: black
-    border: 5px solid black
-    }
+a {
+  color: black;
+  font-weight: bold;
+  text-decorator: none
+}
