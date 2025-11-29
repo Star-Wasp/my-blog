@@ -1,0 +1,23 @@
+html {
+    text-align: center;
+    margin: 10px
+    }
+
+.title {
+    background-color: aquamarine;
+    align: center;
+    padding: 5px;
+    border: 10px solid green
+    }
+
+.post {
+    background: lightblue;
+    padding: 5px;
+    border: 10px solid blue;
+    margin: 10px;
+    }
+
+.post-link {
+    text-color: black
+    border: 5px solid black
+    }

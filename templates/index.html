@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Python Journey Blog</title>
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body>
+    <div class="title">
+       <h1>My Python Journey Blog</h1>
+        <h2>All blog posts:</h2>
+    </div>
+    {% for post in posts[::-1]: %}
+    <div class="post">
+        <h3>{{post.title.upper()}}</h3>
+        <h4>{{post.subtitle}}</h4>
+        <h5>{{post.date}}</h5>
+        <a href="{{url_for('show_post', index=post.id)}}" class="post-link">READ</a>
+    </div>
+    {% endfor %}
+</body>
+</html>
